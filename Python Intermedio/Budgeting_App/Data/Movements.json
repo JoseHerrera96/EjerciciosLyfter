@@ -1,0 +1,6 @@
+[
+  {"date": "02/07/2025", "title": "Salario", "amount": "1200.00", "category": "Trabajo", "movement_type": "Income"},
+  {"date": "03/07/2025", "title": "Pizza", "amount": "40.00", "category": "Comida", "movement_type": "Expense"},
+  {"date": "05/07/2025", "title": "Autobús", "amount": "15.50", "category": "Transporte", "movement_type": "Expense"},
+  {"date": "08/07/2025", "title": "Venta de libro", "amount": "50.00", "category": "Entretenimiento", "movement_type": "Income"}
+]
